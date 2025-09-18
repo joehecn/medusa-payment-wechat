@@ -1,0 +1,16 @@
+{
+  "name": "medusa-e2e-test",
+  "version": "1.0.0",
+  "description": "E2E test environment for medusa-payment-wechat",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "medusa develop",
+    "migrate": "medusa migrations run"
+  },
+  "dependencies": {
+    "@medusajs/framework": "^2.0.0",
+    "@medusajs/payment": "^2.0.0",
+    "medusa-payment-wechat": "file:../.."
+  }
+}
